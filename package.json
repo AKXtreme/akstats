@@ -1,0 +1,6 @@
+{
+  "name": "akstats",
+  "version": "1.0.0",
+  "description": "Custom GitHub stats card API",
+  "private": true
+}
